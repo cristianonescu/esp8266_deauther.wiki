@@ -34,3 +34,8 @@ sudo ln -s /usr/local/bin/python3 python3
 `esptool.py -p /dev/cu.SLAB_USBtoUART -b 115200 write_flash 0x00000 esp8266_deauther.ino.generic.bin`
 
 
+
+# How to display images?
+* Convert image to monochrome save it as .bmp and convert it to XBM.  https://www.online-utility.org/image/convert/to/XBM
+
+
